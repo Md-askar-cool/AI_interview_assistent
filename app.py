@@ -10,9 +10,9 @@ role = st.selectbox("Job role",["Python developer","Java developer","Data Analys
 level =st.selectbox("Level",["Beginner","Intermediate","Advanced"])
 
 with st.sidebar.expander("YOUR PROFILE",expanded=False):
-  st.Write("Name : Mohammed Askar A")
-  st.Write("Age : 19")
-  st.Write("Collage:")
+  st.write("Name : Mohammed Askar A")
+  st.write("Age : 19")
+  st.write("Collage:")
   st.write("Sethu institute of technology")
   st.write("Year : 3rd year")
   st.write("Info : ")
