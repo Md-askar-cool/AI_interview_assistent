@@ -5,9 +5,9 @@ st.set_page_config(page_title = "Ai_Interview_Assistent")
 st.title("AI INTERVIEW ASSISTENT")
 st.caption("Created by Mohammed Askar A")
 
-role = st.selectbox("Job role",["Python developer","Java developer","Data Analyst","Full stack developer"])
+role = st.selectbox("Job role💼",["Python developer","Java developer","Data Analyst","Full stack developer"])
 
-level =st.selectbox("Level",["Beginner","Intermediate","Advanced"])
+level =st.selectbox("Level📈",["Beginner","Intermediate","Advanced"])
 
 with st.sidebar.expander("YOUR PROFILE",expanded=False):
   st.write("Name : Mohammed Askar A")
