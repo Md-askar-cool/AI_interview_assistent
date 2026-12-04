@@ -43,13 +43,13 @@ model = {
 }
 
 if st.button("Generate Responce"):
-  with st.spinner("Loading..⌛")
-  response = Client.chat.completions.create(
+  with st.spinner("Loading..⌛"):    
+    response = Client.chat.completions.create(
     model = model[models],
     messages = [{"role" : "system",
                  "content" : "You are a 10 year experianced technical interviewer"},
                 {"role" : "user","content" : prompt}],
     temperature=0.7)
-  output = response.choices[0].message.content
-  st.write(output)
+    output = response.choices[0].message.content
+    st.write(output)
   
