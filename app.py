@@ -15,7 +15,7 @@ with st.sidebar.expander("YOUR PROFILE",expanded=False):
   st.write("Collage:")
   st.write("Sethu institute of technology")
   st.write("Year : 3rd year")
-  st.write("Info : ")
+  st.write("Intro : ")
   st.write("""Hello my name is Mohammed Askar A.
   I am currently pursuing B.Tech AI&DS at sethu institue of technology.""")
 
