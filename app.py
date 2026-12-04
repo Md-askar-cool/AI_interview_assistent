@@ -23,10 +23,12 @@ with st.sidebar.expander("📋Project_Description", expanded=False):
   st.write("Title:")
   st.write(" AI_INTERVIEW ASSISTANT")
   st.write("Explanation:")
-  st.write("""AI Interview Assistant is an AI-powered application designed to help students prepare for job interviews.
-  It generates interview questions based on the user's profile, skills, and project details.
-  It uses AI models such as OpenAI and Qwen to provide intelligent answers and feedback.
-  It helps users improve their technical knowledge, communication skills, and interview confidence.""")
+  st.write("""AI Interview Assistant is an intelligent,
+  real-time copilot designed to help candidates prepare 
+  for and excel in technical and behavioral interviews.
+  It analyzes interview questions on the fly, suggests
+  structured talking points, and provides instant feedback 
+  on communication clarity and problem-solving approach.""")
 
 
 key = st.secrets["Groq_Api_Key"]
